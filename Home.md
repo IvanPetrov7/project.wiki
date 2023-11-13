@@ -1,3 +1,4 @@
 Welcome to the project wiki!
 
 * [Генерация идей](https://github.com/IvanPetrov7/project/wiki/Генерация-идей)
+* [Модель жизненного цикла](https://github.com/IvanPetrov7/project/wiki/Модель-жизненного-цикла)
